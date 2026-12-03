@@ -1,5 +1,23 @@
 # Dreamy Datasave
 
+<!-- DREAMY-QUICKSTART:START -->
+## Dùng nhanh
+
+Bản đồ API đọc từ source; xem signature tại file được dẫn trước khi gọi. Các thao tác dưới đây không thay thế hướng dẫn tích hợp hoặc bằng chứng runtime.
+
+- [`DatasaveService.Load`](Runtime/DatasaveService.cs)
+- [`DatasaveService.Save`](Runtime/DatasaveService.cs)
+- [`DatasaveService.SaveAll`](Runtime/DatasaveService.cs)
+- [`DatasaveService.Exists`](Runtime/DatasaveService.cs)
+- [`DatasaveService.Delete`](Runtime/DatasaveService.cs)
+
+**Asmdef:** `Dreamy.Datasave.Editor`, `Dreamy.Datasave.Runtime`.
+
+**Dependency:** `com.unity.nuget.newtonsoft-json` ≥ 3.2.1.
+
+Cài dependency trước khi import sample. Khởi tạo tại composition root, truyền dependency xuống consumer; owner giải phóng subscription/tác vụ/handle khi kết thúc. Đọc README đầy đủ để chọn integration/sample đúng owner.
+<!-- DREAMY-QUICKSTART:END -->
+
 Package thuộc Dreamy Game Studio. Hướng dẫn dưới đây mô tả cấu trúc, cách cài vào project và tích hợp ở root/scene.
 
 ## Cài package
